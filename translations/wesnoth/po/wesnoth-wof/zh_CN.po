@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: wesnoth-1.20\n"
 "Report-Msgid-Bugs-To: https://bugs.wesnoth.org/\n"
 "POT-Creation-Date: 2026-08-03 03:45 UTC\n"
-"PO-Revision-Date: 2026-12-05 20:21+0800\n"
+"PO-Revision-Date: 2026-12-07 21:04+0800\n"
 "Last-Translator: vimacs <vimacs.hacks@gmail.com>\n"
 "Language-Team: Wesnoth Simplified Chinese Team\n"
 "Language: zh_CN\n"
@@ -3525,10 +3525,8 @@ msgstr ""
 msgid "... You witnessed only moments ago how we slew a nest of them utterly."
 msgstr "……片刻之前，你才亲眼见到我们如何将一巢生物尽数屠灭。"
 
-# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/06_Landfall.cfg:449
-#, fuzzy
 msgid ""
 "Perhaps... your patrols have been overtaxing, Resha.\n"
 "\n"
@@ -3622,6 +3620,9 @@ msgid ""
 "\n"
 "Dominant Morogor betrayed his own kith; he attacked the very drakes with whom he had sworn alliance!"
 msgstr ""
+"我看你的理智仍未回归，瑞莎！\n"
+"\n"
+"翼主莫罗戈背叛了自己的盟翼；他攻击的正是那些曾与他立誓结盟的龙人！"
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/06x_Winds_of_Fate.cfg:64
@@ -3634,9 +3635,18 @@ msgid ""
 "I should have long ago Spoken the whole of this Memory to you.\n"
 "Yet I had concern it was more than you could believe by word alone."
 msgstr ""
+"不。他攻击的并非龙人……\n"
+"\n"
+"莫罗戈背叛的那些盟友，是异类生灵。\n"
+"或许，正是我们的猎手如今在草野平川上追逐的那一类。\n"
+"\n"
+"我本该早就将这段「记忆」完整地述说给你。\n"
+"只是我担心，仅凭言语，你难以相信。"
 
+# Translated by openai with model deepseek-flash.
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/06x_Winds_of_Fate.cfg:75
+#, fuzzy
 msgid ""
 "Then your concern was well measured, for I disbelieve you even now.\n"
 "\n"
@@ -3647,6 +3657,14 @@ msgid ""
 "\n"
 "No Ancestor would mistake such simple <i>prey</i> for an ally."
 msgstr ""
+"那么你的担忧确有道理，因我此刻仍不信你。\n"
+"\n"
+"那些在平原高草间啃食的‘人类’，\n"
+"那些诱骗野兽驮着他们穿过高草，\n"
+"那些乘着漂流木造物渡海的，\n"
+"与我们的事务无涉。\n"
+"\n"
+"没有哪位先祖会把如此简单的<i>猎物</i>错认为盟友。"
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/06x_Winds_of_Fate.cfg:87
@@ -3658,6 +3676,12 @@ msgid ""
 "Likewise were there those of terrible natures — the Horde, the Jotnar... the Faerie.\n"
 "I fear one of these races is they who swept our folk from this Greatland long ago."
 msgstr ""
+"然而，确曾如此。\n"
+"\n"
+"龙人曾在需要之时，将许多高贵生灵算作盟友——疾足、古龙、匠灵、渊蛇、掷手。\n"
+"\n"
+"同样，也有天性可怖者——兽众、巨灵……精界。\n"
+"我担心，很久以前把我们的族人从这片泰陆上扫除的，正是这些种族中的一支。"
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/06x_Winds_of_Fate.cfg:97
@@ -3669,6 +3693,12 @@ msgid ""
 "If we proceed as we have, we shall drive old allies to war against us.\n"
 "Worse still, we may awaken an ancient foe to our presence in this land."
 msgstr ""
+"在我们长久缺席的岁月里，他们对自己的称呼已经改变。\n"
+"然而我们已遇到的许多生灵，与「口传记忆」中的那些完全相像。\n"
+"他们正是同样的生灵。\n"
+"\n"
+"若我们照旧行事，就会把昔日盟友逼向与我们开战。\n"
+"更糟的是，我们或许会惊醒一个古老的敌人，使其注意到我们已在这片土地上。"
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/06x_Winds_of_Fate.cfg:107
@@ -3677,14 +3707,19 @@ msgid ""
 "\n"
 "By the Honor of my Caste in whole, I hereby Proclaim it so."
 msgstr ""
+"你的首席辅政官所言属实，戈拉克翼主。\n"
+"\n"
+"以我整个种姓的荣誉，我兹此宣告：确然如此。"
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/06x_Winds_of_Fate.cfg:114
 msgid "Dominant Vladnir... never since the exiling has another caste verified our Spoken Memories."
-msgstr ""
+msgstr "维拉德尼尔翼主……自流放以来，从未有其他种姓验证过我们的「口传记忆」。"
 
+# Translated by openai with model deepseek-flash.
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/06x_Winds_of_Fate.cfg:119
+#, fuzzy
 msgid ""
 "We were forbidden to do so.\n"
 "Since the Time of Legend, we clashers have been charged with the keeping of secrets —\n"
@@ -3702,6 +3737,21 @@ msgid ""
 "\n"
 "Yet our written secrets quietly remained."
 msgstr ""
+"我们被禁止这样做。\n"
+"自传说时代起，我们冲击者便受命守护秘密——\n"
+"\n"
+"帕拉帕索斯为寻找九人议会而走过的地底蜿蜒之路。\n"
+"强大自动机的制造之法，直至其将火混入水的金属心脏。\n"
+"维特薇嘉娜在以一场无望决斗拖延伦万之前，向伴侣倾诉的最后爱语。\n"
+"\n"
+"我们先祖的智慧、力量与故事。\n"
+"\n"
+"这些曾由所有龙人自由共享。\n"
+"直到翼主莫罗戈因我们的流放而痛苦，禁止讲述它们。\n"
+"唯独你们的滑翔者种姓不肯遵从。\n"
+"以我们的荣誉，我们遵从了。\n"
+"\n"
+"然而，我们写下的秘密悄然留存。"
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/06x_Winds_of_Fate.cfg:138
@@ -3709,25 +3759,33 @@ msgid ""
 "Now, we are far beyond the Domain of Morogor; here his edicts hold no sway.\n"
 "All that he made secret, I may share with you here."
 msgstr ""
+"如今，我们远在莫罗戈的领地之外；他的敕令在此没有效力。\n"
+"凡他列为秘密之事，我在此都可以与你分享。"
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/06x_Winds_of_Fate.cfg:144
 msgid "Speak no more of your secrets."
-msgstr ""
+msgstr "不要再谈你的秘密。"
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/06x_Winds_of_Fate.cfg:149
 msgid "... Gorla—"
 msgstr "…戈拉—"
 
+# Translated by openai with model deepseek-flash.
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/06x_Winds_of_Fate.cfg:154
+#, fuzzy
 msgid ""
 "I see now how you all cling to your fragments of the past; you cower there with them.\n"
 "Clasher secrets.\n"
 "Glider memories.\n"
 "All useless, as an entire age passed while every one of you feared to act on what you knew!"
 msgstr ""
+"我现在看明白了：你们全都紧抓着过去的碎片；你们缩在那里，与它们为伴。\n"
+"冲击者的秘密。\n"
+"滑翔者的记忆。\n"
+"全都无用——整整一个时代已经过去，而你们每一个都畏惧依自己所知行事！"
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/06x_Winds_of_Fate.cfg:162
@@ -3736,9 +3794,14 @@ msgid ""
 "\n"
 "If we do not heed them, I fear—"
 msgstr ""
+"戈拉克，冲击者的秘密或许载有「口传记忆」所不知的泰陆细节。\n"
+"\n"
+"若我们不加以留意，我担心——"
 
+# Translated by openai with model deepseek-flash.
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/06x_Winds_of_Fate.cfg:169
+#, fuzzy
 msgid ""
 "Speak no more of your fears!\n"
 "\n"
@@ -3746,6 +3809,11 @@ msgid ""
 "So many foes vanquished.\n"
 "Yet still you feel not how we shift the Winds by the force of our Will."
 msgstr ""
+"不要再提你的恐惧！\n"
+"\n"
+"如此多的挑战，我们已克服。\n"
+"如此多的敌人，已被击溃。\n"
+"然而你仍旧感受不到，我们如何以意志之力扭转风势。"
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/06x_Winds_of_Fate.cfg:178
@@ -3754,9 +3822,14 @@ msgid ""
 "\n"
 "While the Spoken Memories tell us steady wings may catch the Winds of Fate—"
 msgstr ""
+"……戈拉克，我不明白你的意思。\n"
+"\n"
+"「口传记忆」告诉我们，稳健的双翼可以乘上命运之风——"
 
+# Translated by openai with model deepseek-flash.
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/06x_Winds_of_Fate.cfg:185
+#, fuzzy
 msgid ""
 "Nay!\n"
 "\n"
@@ -3770,12 +3843,22 @@ msgid ""
 "With no room left for <i>fear</i>.\n"
 "With all your Willful heart, make that world be!"
 msgstr ""
+"不！\n"
+"\n"
+"我们并非只是被风抛来抛去。\n"
+"我们<b>塑造</b>风。\n"
+"\n"
+"我们不是在摸索一条风途。\n"
+"我们是在创造它。\n"
+"\n"
+"以你心中全部火焰，感受世界应有的模样。\n"
+"不给<i>恐惧</i>留下任何余地。\n"
+"以你整颗充满意志的心，让那个世界成真！"
 
-# Translated by openrouter with model deepseek/deepseek-chat-v3.1:free..
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/06x_Winds_of_Fate.cfg:200
 msgid "Perhaps you need witness one final demonstration..."
-msgstr ""
+msgstr "或许你需要亲眼见证最后的示范……"
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/06x_Winds_of_Fate.cfg:205
@@ -3791,11 +3874,21 @@ msgid ""
 "\n"
 "Together we shall provide enough for all of Morogor."
 msgstr ""
+"我兹此召集狩猎。\n"
+"一场胜过以往任何一次的狩猎。\n"
+"\n"
+"三支翼群的猎手。\n"
+"\n"
+"我已传讯卡戎，让其继续向东，越过草野平川。\n"
+"维拉德尼尔，你将会向东南进发，前往暖沙地。\n"
+"我自当向东北进入韦弥尔丛林。\n"
+"\n"
+"我们自当共同为整个莫罗戈备足所需。"
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/06x_Winds_of_Fate.cfg:219
 msgid "Then... so it will be..."
-msgstr ""
+msgstr "那么……便将会如此……"
 
 #. [scenario]: id=07_Harvest
 #: data/campaigns/Winds_of_Fate/scenarios/07_Harvest.cfg:5
@@ -3807,15 +3900,17 @@ msgstr "收成"
 msgid "Dominant Gorlack considered every hunting opportunity along the way to Wesmere."
 msgstr "翼主戈拉克考虑了前往韦弥尔途中的一切狩猎机会。"
 
+# Translated by openai with model deepseek-flash.
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/07_Harvest.cfg:22
+#, fuzzy
 msgid "A deep green swamp offered adequate game. Yet the saurian Arinexis urged him on to the much fatter prize that lay just ahead..."
-msgstr ""
+msgstr "一片深绿的沼泽提供了足够的猎物。然而蜥蜴人阿瑞尼克西斯却催促他向前，去取那近在眼前、更为肥美的猎物……"
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/07_Harvest.cfg:26
 msgid "For in the cold Jungle of Wesmere dwelt a great herd of a new prey–kind. Arinexis spoke of these ‘elves’ as dull witted with a capricious heart, the consequences of remaining too long within their stale realm."
-msgstr ""
+msgstr "只因寒冷的韦弥尔丛林里栖居着一大群新种类的猎物。阿瑞尼克西斯说，这些“精灵”头脑迟钝、心性无常，皆是久居其陈腐国度所致。"
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/07_Harvest.cfg:30
@@ -3942,7 +4037,7 @@ msgstr "<i>…沙克•卡悍，这就是我说过的精灵之软肋嘶嘶…</i
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/07_Harvest.cfg:322
 msgid "These creatures of yours ramble incomprehensibly."
-msgstr ""
+msgstr "你这些生物言语散乱，不可理会。"
 
 #. [message]: speaker=Arinexis
 #: data/campaigns/Winds_of_Fate/scenarios/07_Harvest.cfg:326
@@ -4265,14 +4360,20 @@ msgstr "留下它"
 msgid "$unit.name finds a shiny sapphire. But only a speaking unit can take it!"
 msgstr "$unit.name发现了一颗闪亮的蓝宝石。但是只有能说话的单位才能拿走它！"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/07_Harvest.cfg:634
+#, fuzzy
 msgid ""
 "Flight, spread forth.\n"
 "Seize all this jungle offers us.\n"
 "\n"
 "Then regather upon the Sunreach Peaks."
 msgstr ""
+"翼群，展开。\n"
+"夺取这片丛林所给予我们的一切。\n"
+"\n"
+"而后于日触峰重聚。"
 
 #. [scenario]: id=08_Overlook
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:5
@@ -4374,30 +4475,38 @@ msgstr "“沙民”！"
 msgid "Ah, that is mossst favored name— ‘Sandfolksss’ —bland, yet no negative connotationsss which sssummon..."
 msgstr "啊，这是最嘶嘶受欢迎的名字——“沙民”嘶嘶——平淡无奇，但却没有任何负面含义嘶嘶，让人联想到……"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:288
+#, fuzzy
 msgid "You <b>will</b> be silent."
-msgstr ""
+msgstr "你<b>将</b>噤声。"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:306
+#, fuzzy
 msgid ""
 "Report, Resha.\n"
 "There are still nine wings yet to rejoin us!"
 msgstr ""
+"报来，瑞莎。\n"
+"仍有九支翼队未归！"
 
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:311
 msgid "Gorlack, the wings are slain."
-msgstr ""
+msgstr "戈拉克，翼队已尽数战死。"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:315
 msgid "Impossible..."
-msgstr ""
+msgstr "不可能……"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:319
+#, fuzzy
 msgid ""
 "The jungle withheld the elves’ true number.\n"
 "Just as our pride withheld their true potency.\n"
@@ -4405,20 +4514,31 @@ msgid ""
 "A full host of them now pursues us here.\n"
 "We must retreat to the eyrie with all haste."
 msgstr ""
+"丛林掩住了精灵真正的数目。\n"
+"正如骄傲掩住了他们真正的威势。\n"
+"\n"
+"如今他们全军追逼至此。\n"
+"我们必须以最快速度退回巢堡。"
 
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:336
 msgid "They are coming..."
-msgstr ""
+msgstr "他们来了……"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:340
+#, fuzzy
 msgid ""
 "Our haul is too heavy to be flown with a dozen trips.\n"
 "\n"
 "We must not forsake it.\n"
 "Too much depends on it."
 msgstr ""
+"我等此批战利品太重，往返十二趟也飞运不完。\n"
+"\n"
+"我等不可舍弃它。\n"
+"太多事都系于它。"
 
 #. [message]: speaker=Arinexis
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:347
@@ -4438,12 +4558,12 @@ msgstr "巨龙，莫向此尘吐息嘶嘶！"
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:370
 msgid "Fire Dust... enough to bring down this cave behind us..."
-msgstr ""
+msgstr "火尘……足以令这座洞穴在我等身后崩塌……"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:374
 msgid "... a <b>cave</b>."
-msgstr ""
+msgstr "……一个<b>洞穴</b>。"
 
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:378
@@ -4456,19 +4576,30 @@ msgid ""
 "You delivered me from <b><i>that</i></b> cave alive.\n"
 "I swear to you, Gorlack, I shall now repay you in kind."
 msgstr ""
+"戈拉克，你知道我们必须闯过去……\n"
+"\n"
+"我们自当如此。\n"
+"一起。\n"
+"\n"
+"你曾把我活着从<b><i>那个</i></b>洞穴中带出。\n"
+"我向你起誓，戈拉克，如今我自当以同样的恩义回报你。"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:388
 msgid "Resha... about <b><i>that</i></b> cave... there is someth—"
-msgstr ""
+msgstr "瑞莎……关于<b><i>那个</i></b>洞穴……有件事——"
 
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:406
+#, fuzzy
 msgid ""
 "Land gliders!\n"
 "\n"
 "Their aim must be to delay us before the arrival of the others."
 msgstr ""
+"滑翔者，降落！\n"
+"\n"
+"他们必是想拖住我等，待其余人来援。"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:412
@@ -4477,11 +4608,14 @@ msgid ""
 "\n"
 "The rest of you, into the cave!"
 msgstr ""
+"我需要数名战士守住洞口一线。\n"
+"\n"
+"其余者，进洞！"
 
 #. [message]: race=drake
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:496
 msgid "Such a sickly looking creature."
-msgstr ""
+msgstr "这般病态的生物。"
 
 #. [message]: speaker=Zedrix
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:500
@@ -4590,6 +4724,11 @@ msgid ""
 "That is a fearsome word known from even our oldest Memories.\n"
 "Tell us its full meaning."
 msgstr ""
+"精界……\n"
+"\n"
+"你说追赶我等的那些东西，便是“精界”。\n"
+"那是一个可怖的词语，连我们最古老的「记忆」中也流传着它。\n"
+"将它全部的含义告知我等。"
 
 #. [message]: speaker=Lich-Lord Selmar
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:625
@@ -4602,11 +4741,15 @@ msgid ""
 "Gorlack, it is an ancient foe that hunts us.\n"
 "You must get our flight through this mountain at any cost."
 msgstr ""
+"戈拉克，猎杀我等的是上古之敌。\n"
+"你必须不惜一切代价，带我等翼群穿过此山。"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:634
+#, fuzzy
 msgid "I shall have passage through this mountain. You are advised to move aside."
-msgstr ""
+msgstr "我自当由此山通行。你最好退开。"
 
 #. [message]: speaker=Lich-Lord Selmar
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:640
@@ -4632,7 +4775,7 @@ msgstr "你们这些喷火碍事之人，在任何时代都是祸害。我诅咒
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:701
 msgid "Nay. Gorlack, I shall not depart this cave before you!"
-msgstr ""
+msgstr "不。戈拉克，我绝不会在你之前离开这个洞穴！"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:715
@@ -4641,25 +4784,34 @@ msgid ""
 "\n"
 "Yet I shall not forsake them to such a place as this."
 msgstr ""
+"那两个蜥蜴人跟不上步伐……\n"
+"\n"
+"然而，我绝不会将他们弃于这样的地方。"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:760
+#, fuzzy
 msgid ""
 "Go on, my friend.\n"
 "I shall make sure none follow.\n"
 "\n"
 "Leave this cave behind."
 msgstr ""
+"去吧，我的朋友。\n"
+"我自当确保无人跟来。\n"
+"\n"
+"将这座洞穴抛在身后。"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:769
 msgid "Nay, there is no time, we leave now."
-msgstr ""
+msgstr "不。没有时间了，我们此刻便走。"
 
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:773
 msgid "Tell Karron I always regretted taking her place."
-msgstr ""
+msgstr "告诉卡戎，我始终后悔取代了她的位置。"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:779
@@ -4667,6 +4819,8 @@ msgid ""
 "Resha, we leave this cave together.\n"
 "Just like we did the first one."
 msgstr ""
+"瑞莎，我们一同离开这个洞穴。\n"
+"正如我们当初离开第一个那样。"
 
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:784
@@ -4730,6 +4884,14 @@ msgid ""
 "\n"
 "Our flight was scattered east, deep into the Greatland."
 msgstr ""
+"翼主戈拉克，我带来狩猎的凶讯。\n"
+"\n"
+"卡戎翼群于草原之上遭一群人类重创。\n"
+"卡戎翼主最后的传信说，他们正奋力退往你的巢堡。\n"
+"为援助危难中的卡戎翼群，在一次高贵的尝试中……\n"
+"我的翼主，维拉德尼尔，倒于我们的猎物之手。\n"
+"\n"
+"我们的翼群被冲散，向东，深入泰陆。"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:148
@@ -4739,26 +4901,32 @@ msgstr "………………"
 #. [message]: speaker=Klanir
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:154
 msgid "I must relay what I know to Dominant Karron, should she still live."
-msgstr ""
+msgstr "我须将所知传予卡戎翼主，若她尚存。"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:158
 msgid "Glider, take care."
-msgstr ""
+msgstr "滑翔者，保重。"
 
 #. [message]: speaker=Zedrix
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:173
 msgid "Cold ssseason has arrived. Many moons of cold are now upon usssss."
 msgstr "寒冷的季节来临了嘶嘶。现在我们面临许多寒冷之月嘶嘶。"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:177
+#, fuzzy
 msgid ""
 "We shall set camp there...\n"
 "Where the wounded land bleeds its warming ichor...\n"
 "\n"
 "May it provide the safety for our weary flight that I have failed to."
 msgstr ""
+"我们自当在那里扎营……\n"
+"就在那受伤的土地渗出温暖灵液之处……\n"
+"\n"
+"愿它赐予我疲惫的翼群以庇护，那是我未能给予的。"
 
 #. [message]: speaker=narrator
 #. "Back next spring." As in the season after winter and before summer.
@@ -4792,18 +4960,25 @@ msgstr "尾"
 msgid "fire breath"
 msgstr "火焰吐息"
 
+# Translated by openai with model deepseek-flash.
 #. [message]
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:330
+#, fuzzy
 msgid ""
 "Ho!\n"
 "\n"
 "I do not believe what I see..."
 msgstr ""
+"嗬！\n"
+"\n"
+"我不信眼前所见……"
 
+# Translated by openai with model deepseek-flash.
 #. [message]
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:336
+#, fuzzy
 msgid "It is magnificent."
-msgstr ""
+msgstr "它真壮丽。"
 
 #. [message]
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:340
@@ -4811,6 +4986,8 @@ msgid ""
 "It is a drakekin.\n"
 "Few have beheld such a being since the Time of Legend."
 msgstr ""
+"那是一头古龙。\n"
+"自传说时代以来，鲜有生灵亲眼得见这样的存在。"
 
 #. [message]
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:345
@@ -4819,6 +4996,9 @@ msgid ""
 "\n"
 "It was the drakekin who led us from the Moonlit Wastes in the Time of Fate."
 msgstr ""
+"我们亲眼得见一头古龙……\n"
+"\n"
+"正是古龙，在命运时代引领我们离开月光荒原。"
 
 #. [message]: speaker=Khrakrahs
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:353
@@ -4827,11 +5007,14 @@ msgid ""
 "\n"
 "Fly, my pets! Sweep this place of every scaleless beast so I will have no distraction."
 msgstr ""
+"我知你在此，沙克•卡悍，你这弱者！你该知道，不该擅入我的领地，兄弟！纵使我须搜遍整座山谷，我也将找到你的藏身之处。\n"
+"\n"
+"飞去，我的宠兽！将此地每一头无鳞之兽扫尽，使我再无分心。"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:359
 msgid "It is... an Ancestor..."
-msgstr ""
+msgstr "那是……一位先祖……"
 
 #. [message]: speaker=Zedrix
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:363
@@ -4843,15 +5026,19 @@ msgstr "沙克•卡悍，你不认识柯拉卡拉斯吗……？"
 msgid "Make your final stand"
 msgstr "做最后的抵抗"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Khrakrahs
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:400
+#, fuzzy
 msgid "Be no more."
-msgstr ""
+msgstr "你当不复存在。"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Khrakrahs
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:413
+#, fuzzy
 msgid "Your challenge is accepted."
-msgstr ""
+msgstr "你的挑战，我接受。"
 
 #. [message]: speaker=unit
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:417
@@ -4861,12 +5048,12 @@ msgstr "！！！"
 #. [message]: speaker=Khrakrahs
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:431
 msgid "I will return."
-msgstr ""
+msgstr "我将归来。"
 
 #. [message]: speaker=Khrakrahs
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:466
 msgid "Show yourself, Brother!"
-msgstr ""
+msgstr "现身，兄弟！"
 
 #. [message]: speaker=Zedrix
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:470
@@ -4881,7 +5068,7 @@ msgstr "看啊，强大的沙克•卡悍！"
 #. [message]: speaker=Khrakrahs
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:492
 msgid "You are bold to present such an imposter!"
-msgstr ""
+msgstr "你胆敢带这样的冒名者来见我！"
 
 #. [message]: speaker=Zedrix
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:496
@@ -4890,14 +5077,14 @@ msgid ""
 "\n"
 "I am elder of Green Swamp Clan and all my years Shek’kahan protected usss. I could never missstake sssome impossster for him!"
 msgstr ""
-"冒名顶替者嘶嘶？！\n"
+"冒名者嘶嘶？！\n"
 "\n"
-"我是绿嘶嘶色沼泽部落的长老，我的整个嘶嘶岁月沙克·卡悍都保护着我们。我绝不会将冒名顶替者误认为是他！"
+"我是绿色沼泽部落的长老嘶嘶，我的整个岁月沙克·卡悍都保护着我们嘶嘶。我绝不会将冒名者误认为是他嘶嘶！"
 
 #. [message]: speaker=Zedrix
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:502
 msgid "If you do not sssee this is Shek’kahan... then impossster is <b>you</b>!"
-msgstr "如果你看不出来这是沙克•卡悍嘶嘶……那么冒名顶替者嘶嘶就是<b>你</b>！"
+msgstr "如果你看不出来这是沙克•卡悍嘶嘶……那么冒名者嘶嘶就是<b>你</b>！"
 
 #. [message]: speaker=Arinexis
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:506
@@ -4907,17 +5094,17 @@ msgstr "不要说这么多嘶嘶，泽德里克斯！你会被吃掉的！"
 #. [message]: speaker=Khrakrahs
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:512
 msgid "You are bold indeed, little saurian. What you have told me is false, yet a mere liar could not speak so bravely before a dragon."
-msgstr ""
+msgstr "你确实大胆，小蜥蜴人。你对我所言皆为虚假。然而，一个单纯的骗子，不可能在龙面前如此勇敢地开口。"
 
 #. [message]: speaker=Khrakrahs
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:518
 msgid "Indeed, your heart believes the falsehood you speak... because it wishes to."
-msgstr ""
+msgstr "的确，你的心相信你所说的谎言……因为它愿意相信。"
 
 #. [message]: speaker=Khrakrahs
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:528
 msgid "Zedrix, your Heart shall Reveal its Truth."
-msgstr ""
+msgstr "泽德里克斯，你的心将会显露其真相。"
 
 #. [message]: speaker=Zedrix
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:539
@@ -4926,21 +5113,26 @@ msgid ""
 "\n"
 "... of which I am all that is left."
 msgstr ""
+"柯拉卡拉斯……你的兄弟死了。他为守护自己的领地与卑微的臣民而倒下嘶嘶……\n"
+"\n"
+"……而如今，那一切只剩我一人。"
 
 #. [message]: speaker=Khrakrahs
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:547
 msgid "So then it is true..."
-msgstr ""
+msgstr "如此，此事为真……"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Khrakrahs
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:553
+#, fuzzy
 msgid "It was nigh every season he would intrude upon my domain or me his. Each time, there was such a glorious battle between us, the sons of Drugis, as to impart even the clouds with fright. I must not have challenged him enough that he grew weak, vulnerable. Now another great battle between us there will never be. Now there is only me."
-msgstr ""
+msgstr "几乎每个季节，他都会侵入我的领地，或我侵入他的。每次，我们这两名德鲁吉斯之子之间都会爆发一场辉煌的战斗，其声势甚至令云层惊惧。我一定是未能充分挑战他，才使他变得虚弱、脆弱。如今，我们之间再不会有另一场大战。如今，只剩我。"
 
 #. [message]: speaker=Khrakrahs
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:562
 msgid "I go."
-msgstr ""
+msgstr "我离去。"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:570
@@ -4949,16 +5141,19 @@ msgid ""
 "\n"
 "Yet to his last breath, he was fearless."
 msgstr ""
+"先祖，你曾说沙克•卡悍变得虚弱……\n"
+"\n"
+"然而直至最后一息，他仍无所畏惧。"
 
 #. [message]: speaker=Khrakrahs
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:578
 msgid "Yes, Shek’kahan was fearless."
-msgstr ""
+msgstr "是的，沙克•卡悍无所畏惧。"
 
 #. [message]: speaker=Khrakrahs
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:584
 msgid "<b>That</b> was his weakness."
-msgstr ""
+msgstr "<b>那</b>正是他的弱点。"
 
 #. [scenario]: id=10_Fire_Meets_Steel
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:11
@@ -5018,15 +5213,17 @@ msgstr "我现在知道你不是沙克•卡悍嘶嘶。我看到了我希望看
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:336
 msgid "As have I..."
-msgstr ""
+msgstr "我亦曾如此……"
 
 #. [message]: speaker=Zedrix
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:340
 msgid "What do you mean?"
 msgstr "什么意思？"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:344
+#, fuzzy
 msgid ""
 "As a fledgling long ago...\n"
 "I strayed far from the Eyrie of Vladnir, lost in dreams of glorious things to be.\n"
@@ -5037,18 +5234,34 @@ msgid ""
 "\n"
 "It had cornered her."
 msgstr ""
+"当年，我还是一只幼龙……\n"
+"我远离了维拉德尼尔的巢堡，迷失在对未来荣光的梦想里。\n"
+"\n"
+"在附近一处洞穴中，我听见哭喊。\n"
+"我的朋友瑞莎偶然撞见了一名蒙羞的叛离者，正藏身其中。\n"
+"它欲取她性命，以守住自己在此的秘密。\n"
+"\n"
+"它已将她逼入死角。"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:355
+#, fuzzy
 msgid ""
 "I thought myself invulnerable, the hero in my own tale.\n"
 "I charged at the beast, striking with bare claws, spitting feeble sparks.\n"
 "\n"
 "With one swipe I was sent to the ground, bleeding."
 msgstr ""
+"我自以为不可伤损，是自己故事中的英雄。\n"
+"我冲向那恶兽，以赤裸的爪击打，吐出微弱火星。\n"
+"\n"
+"它只一挥，我便倒地流血。"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:362
+#, fuzzy
 msgid ""
 "My body froze me as it readied to flee...\n"
 "\n"
@@ -5056,9 +5269,16 @@ msgid ""
 "\n"
 "Flee... abandon Resha to die..."
 msgstr ""
+"我的身体僵住，只欲逃走……\n"
+"\n"
+"逃走的欲望不可抗拒……\n"
+"\n"
+"逃走……弃瑞莎于死地……"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:370
+#, fuzzy
 msgid ""
 "The agonizing guilt of that last thought—\n"
 "\n"
@@ -5068,9 +5288,17 @@ msgid ""
 "I would do anything to save my friend.\n"
 "I felt the whole world around me burning for the means to save her."
 msgstr ""
+"最后那念头的愧疚，令我痛苦不堪——\n"
+"<b>让我的朋友去死。</b>\n"
+"\n"
+"它以一股陌生的激情，重新点燃我的心。\n"
+"为救朋友，我愿做任何事。\n"
+"我感到周遭整个世界都在为救她的手段而燃烧。"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:380
+#, fuzzy
 msgid ""
 "That is when I felt it beneath my right wing.\n"
 "A clasher’s spear, broken a reach beneath the head.\n"
@@ -5078,33 +5306,51 @@ msgid ""
 "\n"
 "It was there now."
 msgstr ""
+"就在那时，我感到右翼下有个东西。\n"
+"一柄冲击者的长矛，在矛头下方一臂处折断。\n"
+"我进洞时，它并不在那里。\n"
+"\n"
+"此刻，它在那里。"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:388
+#, fuzzy
 msgid ""
 "The rogue turned to finish Resha.\n"
 "\n"
 "I threw myself upon it with all my hate.\n"
 "The spear I ran deep into its cold heart."
 msgstr ""
+"那叛离者转身，要了结瑞莎。\n"
+"\n"
+"我怀着全部憎恨扑向它。\n"
+"我将长矛深深刺入它冰冷的心。"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:395
+#, fuzzy
 msgid ""
 "Ever since have I trusted absolutely in the fire that saved my friend...\n"
 "\n"
 "Ever since have I fled the fear that drove me toward such vile cowardice."
 msgstr ""
+"自那以后，我全然信赖那救了我朋友的火……\n"
+"\n"
+"自那以后，我逃避那恐惧——它曾驱我走向如此卑劣的怯懦。"
 
 #. [message]: speaker=Zedrix
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:401
 msgid "You shunned Resha’s fears too."
 msgstr "你也回避了瑞莎的恐惧。"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:405
+#, fuzzy
 msgid "Breathing in her fears could chill my heart to cowardice."
-msgstr ""
+msgstr "吸入她的恐惧，会将我的心冻成怯懦。"
 
 #. [message]: speaker=Zedrix
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:409
@@ -5117,20 +5363,24 @@ msgstr ""
 "\n"
 "她为你感到的恐惧使它如此嘶嘶。"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:415
+#, fuzzy
 msgid "...... It did."
-msgstr ""
+msgstr "……确实如此。"
 
 #. [message]: speaker=Zedrix
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:419
 msgid "Your fear for her made you brave."
 msgstr "你为她产生的恐惧让你变得勇敢。"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:423
+#, fuzzy
 msgid "A discarded spear made me brave."
-msgstr ""
+msgstr "一柄被丢弃的长矛，使我勇敢。"
 
 #. [message]: speaker=Zedrix
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:427
@@ -5187,6 +5437,8 @@ msgid ""
 "I do not grasp the words you speak.\n"
 "Use fewer of them with less haste."
 msgstr ""
+"我不明白你说的话。\n"
+"说得少些，说得慢些。"
 
 #. [message]: speaker=Thurdakor
 #. "Now just what in the fiendish skies above is that supposed to mean?! I
@@ -5209,7 +5461,7 @@ msgstr "别理他，他喝得太多了。"
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:545
 msgid "If you depart now no harm will come to you."
-msgstr ""
+msgstr "若你现在离去，你将会毫发无伤。"
 
 #. [message]: speaker=Thurdakor
 #. By "boys" he is referring to his own men in a lighthearted way.
@@ -5248,9 +5500,12 @@ msgid ""
 "Behold what ends you have wrought.\n"
 "You can no easier cast us off these peaks than we could pull you from the deep."
 msgstr ""
+"看吧，你们招致了何种结局。\n"
+"你们无法将我们从这些山峰上逐走，正如我们无法将你们从深处拖出。"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:624
+#, fuzzy
 msgid ""
 "I offer you this pact.\n"
 "\n"
@@ -5259,6 +5514,12 @@ msgid ""
 "The vast under world beneath these we shall not violate.\n"
 "Both of us may hunt the lowlands so long as one takes not the other as game."
 msgstr ""
+"我向你们提出这份盟约。\n"
+"\n"
+"所有山峰都是我们的领地。\n"
+"为我们的金属工坊，山中的土壤亦归我们。\n"
+"这些山峰之下广阔的地下世界，我们自当不会侵犯。\n"
+"双方皆可狩猎低地，只要一方不将另一方当作猎物。"
 
 #. [message]: speaker=Thurdakor
 #. "Not sure I like the sound of this deal."
@@ -5273,6 +5534,9 @@ msgid ""
 "We covet the soil as little as you do the clouds.\n"
 "We shall find no better neighbors than each other."
 msgstr ""
+"这是你们将会得到的最好条件。\n"
+"我们不贪图土壤，正如你们不贪图云层。\n"
+"我们自当找不到比彼此更好的邻居。"
 
 #. [message]: speaker=Thurdakor
 #. "You're not easy to haggle with, dragon."
@@ -5290,12 +5554,12 @@ msgstr "行，这买卖俺们成交了。俺甚至可以把俺的小宠物龙给
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:747
 msgid "Gorlack, it seems no cave can keep us!"
-msgstr ""
+msgstr "戈拉克，看来没有哪个洞穴能留住我们！"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:753
 msgid "<i>Resha...</i>"
-msgstr "<i>瑞莎……</i>"
+msgstr "<b>瑞莎……</b>"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:759 data/campaigns/Winds_of_Fate/utils/characters.cfg:125
@@ -5309,8 +5573,10 @@ msgstr "瑞莎！"
 msgid "Well, that is it fur me, back doon th’ shute."
 msgstr "好了，俺的任务到此为止，该从这条通道下去了。"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:784
+#, fuzzy
 msgid ""
 "The deep dwellers hewed through my tomb of broken stone to uncover me.\n"
 "I was to be their captive in the underworld forever.\n"
@@ -5318,21 +5584,26 @@ msgid ""
 "\n"
 "By your pact with them, I was freed."
 msgstr ""
+"深居者凿穿了我那碎石垒成的坟墓，将我掘出。\n"
+"我本要永远做他们地下的俘虏。\n"
+"被当作一件奇物，用来吓唬他们的幼崽，使其不敢游荡到地面。\n"
+"\n"
+"因你与他们订下的盟约，我得以自由。"
 
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:792
 msgid "My friend, I am once again in your debt."
-msgstr ""
+msgstr "我的朋友，我又一次欠下你的恩情。"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:798
 msgid "Nay, Resha, it is I that owes you."
-msgstr ""
+msgstr "不，瑞莎，是我欠你。"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:804
 msgid "Come, we have much to prepare for."
-msgstr ""
+msgstr "随我来。我们有许多事要准备。"
 
 #. [scenario]: id=11_Crosswind
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:9
@@ -5373,17 +5644,29 @@ msgid ""
 "When the Flight of Gorlack did not return,\n"
 "I assumed you all had perished to the wild creatures of this land."
 msgstr ""
+"戈拉克，见你活着，很好。\n"
+"瑞莎，你也是。\n"
+"\n"
+"戈拉克的翼群没有归来，\n"
+"我原以为你们都已死于这片土地的野兽之口。"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:219
+#, fuzzy
 msgid ""
 "Karron, likewise!\n"
 "\n"
 "If only Vladnir had shared our fortune."
 msgstr ""
+"卡戎，我也一样！\n"
+"\n"
+"但愿维拉德尼尔也与我们共承此运。"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Karron
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:225
+#, fuzzy
 msgid ""
 "Indeed, Vladnir will be remembered.\n"
 "Vladnir will be avenged.\n"
@@ -5395,29 +5678,48 @@ msgid ""
 "Working together, we shall swiftly cull the prey-kinds that proved problematic.\n"
 "At last we shall tame this <i>wild</i> land."
 msgstr ""
+"的确。维拉德尼尔将被铭记。\n"
+"维拉德尼尔的仇将会得报。\n"
+"\n"
+"五支新翼群已抵达你的巢堡。\n"
+"另有七支将在一月之内赶到。\n"
+"明年，还会再增整整十二支。\n"
+"\n"
+"协同行动，我们将会迅速清剿那些棘手的猎物。\n"
+"最终，我们将会驯服这片<b>蛮荒</b>之地。"
 
 #. [message]: speaker=Arinexis
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:239
 msgid "Yesss!"
 msgstr "是的嘶嘶！"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:245
+#, fuzzy
 msgid ""
 "Karron, not even the whole of Morogor could subdue this land.\n"
 "Not in the way we strove to."
 msgstr ""
+"卡戎，纵然整个莫罗戈倾力而来，也降服不了这片土地。\n"
+"不能以我们曾力图采用的方式。"
 
 #. [message]: speaker=Karron
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:250
+#, fuzzy
 msgid ""
 "Gor— ... ... never before have you spoken as this...\n"
 "\n"
 "Gorlack, by your own measure, you speak cowardice!"
 msgstr ""
+"戈——…… ……你从未这样说过话……\n"
+"\n"
+"戈拉克，按你自己的标准，你这是在说怯懦之言！"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:258
+#, fuzzy
 msgid ""
 "My measure was wrong.\n"
 "I thought we need only escape Morogor to fulfill our reascension from exile.\n"
@@ -5433,6 +5735,19 @@ msgid ""
 "That is why our noble Ancestors exiled us.\n"
 "Until we learn to temper our pride with fear we remain the creatures they exiled."
 msgstr ""
+"我的标准错了。\n"
+"我原以为，我们只需逃离莫罗戈，便可完成自流放中的复升。\n"
+"然而，我们随身带着莫罗戈的某种东西。\n"
+"它的无所畏惧。\n"
+"\n"
+"如同被流放的先祖，我们骄傲地沿最短的路径飞行。\n"
+"凡出现在我们面前的生灵，我们皆斩倒，甚至彼此。\n"
+"我们变得如同古老敌手之一——兽众、巨灵、精界……龙人。\n"
+"直到我们如同先前的翼主莫罗戈一般，被败亡猝然袭至。\n"
+"只因我们避弃一切恐惧。\n"
+"\n"
+"正因如此，我们高贵的先祖才流放了我们。\n"
+"除非我们学会以恐惧节制骄傲，否则我们仍将是他们流放的那种生灵。"
 
 #. [message]: speaker=Karron
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:274
@@ -5441,6 +5756,9 @@ msgid ""
 "\n"
 "By your honor, Gorlack, you must return to your eyrie, to complete what you began!"
 msgstr ""
+"这些滑翔者的愚妄，够了！\n"
+"\n"
+"凭你的荣誉，戈拉克，你必须返回你的巢堡，完成你已开始之事！"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:282
@@ -5451,6 +5769,11 @@ msgid ""
 "You may return with the remaining provisions we gathered.\n"
 "Once returned, you may claim the eyrie I forsook."
 msgstr ""
+"<b>此地</b>如今便是我的巢堡。\n"
+"我必须留在这里，庇护我的翼群，避开那将要到来的战争。\n"
+"\n"
+"你可带着我们收集的剩余给养返回。\n"
+"返回之后，你便可认领我舍弃的巢堡。"
 
 #. [message]: speaker=Karron
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:290
@@ -5460,23 +5783,35 @@ msgid ""
 "\n"
 "Gorlack, the hunt is not ended!"
 msgstr ""
+"你曾发誓援助那些远赴你泰陆的人！\n"
+"你曾发起这场狩猎——\n"
+"\n"
+"戈拉克，狩猎尚未结束！"
 
 #. [message]: speaker=Arinexis
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:299
 msgid "Lisssten to Karron!"
 msgstr "听卡戎的嘶嘶！"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:305
+#, fuzzy
 msgid ""
 "My summons was never issued; the arrival of the flights was premature.\n"
 "My hunt was indeed ended, by failure.\n"
 "\n"
 "There is nothing more I can do for our folk now—"
 msgstr ""
+"我从未发出征召；各翼群的到来过早。\n"
+"我的狩猎确已因失败而终结。\n"
+"\n"
+"如今，我已无法为同族再做些什么——"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Karron
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:312
+#, fuzzy
 msgid ""
 "You may embrace your cowardice, Gorlack.\n"
 "Hide here in your hovel with it.\n"
@@ -5487,40 +5822,69 @@ msgid ""
 "\n"
 "Through the Ways of Morogor, I Proclaim you Deprived."
 msgstr ""
+"你尽可拥抱你的怯懦，戈拉克。\n"
+"就带着它藏在这破屋里。\n"
+"\n"
+"但你的翼群不会因你而蒙羞。\n"
+"他们会随我回去，重新加入狩猎。\n"
+"去援助你已抛弃的同族得救！\n"
+"\n"
+"依《莫罗戈律法》，我兹此宣告你为「褫位者」。"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:325
+#, fuzzy
 msgid ""
 "We are far beyond Morogor.\n"
 "\n"
 "Here its Ways do not apply."
 msgstr ""
+"我们已远离莫罗戈。\n"
+"\n"
+"在此地，它的律法并不适用。"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Karron
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:331
+#, fuzzy
 msgid ""
 "Then only one fix remains... a trial to the death.\n"
 "\n"
 "Damn you for this, Gorlack.\n"
 "You have left me only the coldest choice."
 msgstr ""
+"那么只剩一个了结之法……一场生死试炼。\n"
+"\n"
+"为此，我诅咒你，戈拉克。\n"
+"你只给我留下了最冷酷的选择。"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:340
+#, fuzzy
 msgid "Gorlack, recall how we took captive the orc creature back in Morogor..."
-msgstr ""
+msgstr "戈拉克，回想我们在莫罗戈如何活捉那兽人……"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:346
+#, fuzzy
 msgid ""
 "Agreed.\n"
 "We must do the same.\n"
 "\n"
 "Karron is to be taken alive."
 msgstr ""
+"我同意。\n"
+"我们须照此行事。\n"
+"\n"
+"卡戎须被活捉。"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:355
+#, fuzzy
 msgid ""
 "Before it set camp, I beheld a curious detail of Flight Karron.\n"
 "\n"
@@ -5530,11 +5894,20 @@ msgid ""
 "Yet burners too were absent.\n"
 "It may be two castes is all that remains of her flight."
 msgstr ""
+"在卡戎翼群扎营之前，我察觉一处异样。\n"
+"\n"
+"其中不见滑翔者。\n"
+"或许他们正在侦察……\n"
+"\n"
+"然而灼烧者也不在其中。\n"
+"我思量，她的翼群或许只剩下两个种姓。"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:367
+#, fuzzy
 msgid "Whatever the case, Karron must not be underestimated."
-msgstr ""
+msgstr "无论情形如何，卡戎都不可被低估。"
 
 #. [message]: speaker=Arinexis
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:398
@@ -5548,6 +5921,9 @@ msgid ""
 "\n"
 "Very well, <i>little fledgling</i>, you have earned my respect."
 msgstr ""
+"想不到这般小的生灵，心中的火焰竟比我同族更盛……\n"
+"\n"
+"很好，<b>小雏龙</b>，你已赢得我的敬意。"
 
 #. [message]: speaker=Zedrix
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:410
@@ -5590,18 +5966,23 @@ msgstr "是我，远古的前辈。我寻求你的帮助嘶嘶。"
 msgid "Reks help favorite pet. Reks help green one."
 msgstr "雷克斯帮心爱的宠物。雷克斯帮那个绿皮的。"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:465
+#, fuzzy
 msgid ""
 "Hail, Shussek.\n"
 "\n"
 "You are strangely far flown from that shoal you so coveted."
 msgstr ""
+"向你致意，舒塞克。\n"
+"\n"
+"你竟从你如此珍视的那片浅滩远飞至此，着实异样。"
 
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:477
 msgid "...... You are far from your reef."
-msgstr ""
+msgstr "……你离你的礁石很远。"
 
 #. [message]: speaker=Shussek
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:483
@@ -5645,6 +6026,9 @@ msgid ""
 "\n"
 "Perhaps one of their caste may reveal its meaning."
 msgstr ""
+"这块火鳞上刻着冲击者的「秘刻」……\n"
+"\n"
+"或许他们种姓中的某位能解读其意。"
 
 #. [message]: speaker=narrator
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:577
@@ -5721,10 +6105,12 @@ msgstr ""
 "\n"
 "― 传说时代 31 世纪 ―"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Karron
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:631
+#, fuzzy
 msgid "Gliders, engage!"
-msgstr ""
+msgstr "滑翔者，接战！"
 
 #. [message]: speaker=Karron
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:657
@@ -5733,6 +6119,9 @@ msgid ""
 "\n"
 "Now!"
 msgstr ""
+"灼烧者……\n"
+"\n"
+"动手！"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:759
@@ -5741,21 +6130,26 @@ msgid ""
 "\n"
 "My Windpath spared one friend... only to cut down another..."
 msgstr ""
+"卡戎。\n"
+"\n"
+"我的风途保全了一位朋友……却只让我斩倒另一位……"
 
 #. [message]: speaker=Arinexis
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:775
 msgid "You win, I go... I run."
-msgstr ""
+msgstr "你赢了，我走……我跑。"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Karron
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:803
+#, fuzzy
 msgid "You have one last victory over me... finish it."
-msgstr ""
+msgstr "你对我还有最后一场胜利……动手了结。"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:809
 msgid "Nay."
-msgstr ""
+msgstr "不。"
 
 #. [message]: speaker=Karron
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:813
@@ -5770,6 +6164,10 @@ msgid ""
 "\n"
 "As a friend seeking to keep you from the turmoil that is soon to be."
 msgstr ""
+"卡戎，我放逐你，逐出泰陆，逐出这东方远地。\n"
+"不是以竞位战中胜者击败对手的身份……\n"
+"\n"
+"而是作为朋友，想让你避开即将到来的动荡。"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:828
@@ -5782,11 +6180,20 @@ msgid ""
 "\n"
 "This will be a war with prey."
 msgstr ""
+"我力图阻止翼群之间的战争。\n"
+"却只换来一场未知的战争。\n"
+"\n"
+"成群到来的饥饿翼群，将发起一场远比我那场更宏大的狩猎。\n"
+"然而这将不再是狩猎……\n"
+"\n"
+"这将是一场猎杀之战。"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Karron
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:838
+#, fuzzy
 msgid "Prey can no more make war on us than could the clouds."
-msgstr ""
+msgstr "猎物不可能向我们开战，正如云也不能。"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:844
@@ -5797,6 +6204,11 @@ msgid ""
 "Where they will meet fates unknown as it was with the Flight of Vladnir.\n"
 "Only through defeat may some learn the creatures they hunt are much more than prey."
 msgstr ""
+"他们已然开战，我们都亲眼见证。\n"
+"\n"
+"前来的翼群中，或许有一半会散入泰陆深处。\n"
+"在那里，他们会遭遇未知的命运，正如维拉德尼尔翼群那般。\n"
+"唯有历经败亡，有些龙人才可能明白：他们所猎的生物远不只是猎物。"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:854
@@ -5806,6 +6218,10 @@ msgid ""
 "They are our equals until we <b>prove</b> ourselves their betters.\n"
 "In this Great Contention."
 msgstr ""
+"诚然，这些生物同为争夺世界支配权的竞争者。\n"
+"这泰陆便是我们的竞技场。\n"
+"在我们<b>证明</b>自己优于他们之前，他们与我们同等。\n"
+"就在这场大争霸中。"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:863
@@ -5817,16 +6233,22 @@ msgid ""
 "Our every move must be part of a grander design for victory.\n"
 "In this Great Contention that will take a thousand years."
 msgstr ""
+"我们须从这片土地的高贵生灵中寻得盟友。\n"
+"比如我们温良的蜥蜴人。\n"
+"还有那些深居者，如今我们已与他们订下盟约。\n"
+"\n"
+"我们的每一步，都必须是胜利宏图的一部分。\n"
+"在这场将持续千年的大争霸中。"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:874
 msgid "By this Windpath alone shall we reascend to dominate the world once again."
-msgstr ""
+msgstr "唯有循此风途，我们才会复升，重新支配世界。"
 
 #. [message]: speaker=Karron
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:878
 msgid "Gorlack, I do not feel this... Windpath beneath my wings..."
-msgstr ""
+msgstr "戈拉克，我感觉不到这条……风途在我的翼下……"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:884
@@ -5838,6 +6260,12 @@ msgid ""
 "Seek out new lands with the wisdom learned from mistakes made here.\n"
 "Let your gliders’ Spoken Memories guide the way."
 msgstr ""
+"因为你仍无所畏惧，我的朋友。\n"
+"正因如此，我才将你放逐向西，远离这场危机。\n"
+"\n"
+"带着你的翼群向西，甚至越过莫罗戈。\n"
+"以在此地犯错所得的智慧，寻找新的土地。\n"
+"让你滑翔者的「口传记忆」指引道路。"
 
 #. [message]: speaker=Karron
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:893
@@ -5846,6 +6274,9 @@ msgid ""
 "\n"
 "We may together take on this adventure as it always should have been."
 msgstr ""
+"戈拉克，让我们的两支翼群都向西去。\n"
+"\n"
+"我们或可一同踏上这场冒险，正如它本就该有的样子。"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:901
@@ -5856,6 +6287,11 @@ msgid ""
 "You spoke rightly before, I must finish what I began.\n"
 "When defeat drives our folk to seek a new Windpath, I must be here to provide it."
 msgstr ""
+"我很抱歉，卡戎。\n"
+"我们的风途绝不会如你所愿地交汇。\n"
+"\n"
+"你先前说得对，我必须完成我开启的事业。\n"
+"当败亡驱使我们的同族寻求新的风途时，我必须在此提供它。"
 
 #. [message]: speaker=Karron
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:909
@@ -5864,11 +6300,14 @@ msgid ""
 "\n"
 "May your fire light the way in darkness."
 msgstr ""
+"那就只能如此了……\n"
+"\n"
+"愿你的火光照亮黑暗。"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:917
 msgid "May your wings catch the winds to soar."
-msgstr ""
+msgstr "愿你的双翼乘风翱翔。"
 
 #. [scenario]: id=12_Epilogue
 #: data/campaigns/Winds_of_Fate/scenarios/12_Epilogue.cfg:5
