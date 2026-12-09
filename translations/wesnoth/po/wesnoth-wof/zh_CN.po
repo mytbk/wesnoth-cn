@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: wesnoth-1.20\n"
 "Report-Msgid-Bugs-To: https://bugs.wesnoth.org/\n"
 "POT-Creation-Date: 2026-08-03 03:45 UTC\n"
-"PO-Revision-Date: 2026-12-09 22:58+0800\n"
+"PO-Revision-Date: 2026-12-09 23:56+0800\n"
 "Last-Translator: vimacs <vimacs.hacks@gmail.com>\n"
 "Language-Team: Wesnoth Simplified Chinese Team\n"
 "Language: zh_CN\n"
@@ -127,11 +127,10 @@ msgstr "狩猎"
 msgid "From the skies above, the glider caste felt the Winds."
 msgstr "于九天之上，滑翔者感命运之风。"
 
-# Translated by openrouter with model tencent/hy4-flash.
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/01_The_Hunt.cfg:23
 msgid "They saw the diminishment of our nourishing lands as the isles of Morogor slipped into the sea. They heard the cries of starving hatchlings before the wasting’s eternal hush."
-msgstr ""
+msgstr "他们眼见莫罗戈群岛沉入大海，养育我们的土地日渐萎缩。他们听见饥饿雏龙的哀啼，直至衰亡带来永恒的寂静。"
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/01_The_Hunt.cfg:26
@@ -245,9 +244,10 @@ msgstr ""
 "卡戎确实从未与我们同列。\n"
 "她的心所求的是荣耀，高于我们更宏大的目标。"
 
-# Translated by openai with model opencode-go:minimax-m4.
+# Translated by openai with model opencode-go:kimi-k3.1-pro.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/01_The_Hunt.cfg:178
+#, fuzzy
 msgid ""
 "We need no further hunters to prevail here.\n"
 "No less of a challenge readies us for aspirancy.\n"
@@ -255,6 +255,11 @@ msgid ""
 "\n"
 "Call the Hunt."
 msgstr ""
+"我等无需更多猎手，亦能在此取胜。\n"
+"唯有不逊于此的挑战，方能磨砺我们，备竞争位。\n"
+"你们种姓长久以来预言的复升，亦是如此。\n"
+"\n"
+"召唤狩猎。"
 
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/01_The_Hunt.cfg:186
@@ -548,9 +553,10 @@ msgstr "晋升为竞位者后，戈拉克只需再完成一项职责，便可确
 msgid "The opportunity arose with a summons from Dominant Vladnir..."
 msgstr "机会随着翼主维拉德尼尔的召令而来……"
 
-# Translated by openrouter with model tencent/hy4-flash.
+# Translated by openai with model opencode-go:kimi-k3.1-pro.
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:27
+#, fuzzy
 msgid ""
 "The treachery of Gorath Ohm was only a brush with the coming war between flights.\n"
 "Many eyes watch us that will soon be of rogues.\n"
@@ -559,6 +565,12 @@ msgid ""
 "For even now an infestation of voracious landbound creatures keeps a holdfast on our northernmost isle.\n"
 "This isle that was before bountiful with game is now laid bare by these infesters."
 msgstr ""
+"戈拉斯·奥姆的叛行，不过是将至的翼群之战的一段前奏。\n"
+"许多眼睛正注视着我们，其主很快便会成为叛离者。\n"
+"它们在搜寻我们的弱点……\n"
+"\n"
+"因为就在此刻，一群贪食的陆行生物仍在我们最北的岛屿上盘踞成灾。\n"
+"这座岛屿昔日易得猎物丰足，如今却被这些害兽搜刮一空。"
 
 #. [part]
 #. [unit]: id=Vladnir, type=Drake Warden, role=dominant
@@ -675,7 +687,6 @@ msgstr ""
 "为使我能生擒猎物之首，不损其形。\n"
 "火焰触及之时，这生物或许会吐露通往海外远土的秘密。"
 
-# Translated by openai with model opencode-go:minimax-m4.
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:102
 msgid ""
@@ -683,6 +694,9 @@ msgid ""
 "If the far lands of glider legend ever were, they now dwell below the waves.\n"
 "Every raindrop drowns more of the world till the sky itself is filled."
 msgstr ""
+"你又在浪费时间，琢磨瑞莎那套滑翔者的无稽之谈！\n"
+"滑翔者传说中的远方陆地，即便存在过，如今也已沉于波涛之下。\n"
+"每一滴雨都在淹没更多大地，直到灌满天穹本身。"
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:109
@@ -1025,12 +1039,11 @@ msgstr ""
 msgid "Release me now and maybe I let some of you live... for future sport of my archers! Hahahaha!"
 msgstr "现在放了我，也许我会让你们几个活着……留给我的弓手日后取乐！哈哈哈哈！"
 
-# Translated by openai with model opencode-go:minimax-m4.
 #. [message]: speaker=Gorlack
 #. ‘Spit’ as in a device on which to roast meat.
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:600
 msgid "Put him on the <i>Spit of Telling</i>."
-msgstr ""
+msgstr "把他架上<b>吐实之叉</b>。"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:673
@@ -1075,7 +1088,6 @@ msgstr ""
 msgid "Koli"
 msgstr "科利"
 
-# Translated by openai with model opencode-go:minimax-m4.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:723
 msgid ""
@@ -1083,6 +1095,9 @@ msgid ""
 "\n"
 "Now, see to—"
 msgstr ""
+"我们的猎手将会完成收割。\n"
+"\n"
+"现在，去处理——"
 
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:732
@@ -1142,7 +1157,6 @@ msgstr ""
 msgid "If you approach any closer, then by the Ways of Morogor we shall Proclaim you Rogue."
 msgstr "你们若再靠近一步，我等当依「莫罗戈律法」宣告你们为「叛离者」。"
 
-# Translated by openai with model opencode-go:minimax-m4.
 #. [message]: speaker=Koli
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:792
 msgid ""
@@ -1152,6 +1166,11 @@ msgid ""
 "\n"
 "Then the needs of our hatchlings will demand the taking of your hunting grounds."
 msgstr ""
+"若我的翼群已然叛离，你们早已知晓。\n"
+"因为到了对你们用兵之时，我自当先行示警，言明我的冷酷意图。\n"
+"这将是我对你们——我的龙人同胞——所尽的最后一份道义……\n"
+"\n"
+"随后，我们的雏龙所需，将会迫使我夺取你们的猎场。"
 
 #. [message]: speaker=Koli
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:800
@@ -1269,15 +1288,20 @@ msgstr ""
 "很可能正是如此，瑞莎。\n"
 "现在说我们猎物在东方的去向。"
 
-# Translated by openai with model opencode-go:minimax-m4.
+# Translated by openai with model opencode-go:kimi-k3.1-pro.
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/02x_Victory_Feast.cfg:72
+#, fuzzy
 msgid ""
 "Perilous that way is.\n"
 "A wide stretch of sea unexceptional flyers might cross with fortune from the Winds.\n"
 "\n"
 "Then only a cluster of shoals to rest them, which might be slid past unnoticed with perilous ease."
 msgstr ""
+"此途凶险。\n"
+"前方横着一片宽阔海域，飞行技艺寻常者若得风势眷顾，或可横渡。\n"
+"\n"
+"其后唯有一片浅滩可供歇息，却极易在飞掠中被错过，轻易得令人心惊。"
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/02x_Victory_Feast.cfg:80
@@ -1609,7 +1633,6 @@ msgstr ""
 "\n"
 "也许滑翔者的智慧，与你们本种姓守护的诸多书写「秘刻」确有交汇。"
 
-# Translated by openai with model opencode-go:minimax-m4.
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/03x_Final_Departure.cfg:39
 msgid ""
@@ -1621,6 +1644,13 @@ msgid ""
 "\n"
 "Your glider first intendant is well chosen for the journey ahead of you."
 msgstr ""
+"我受禁令所限，不得明言。\n"
+"滑翔者可以分享他们的「记忆」。\n"
+"我们冲击者必须严守「秘刻」。\n"
+"\n"
+"但我可以言此……\n"
+"\n"
+"你的滑翔者首席辅政官选得甚当，堪与你共赴前路。"
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/03x_Final_Departure.cfg:50
@@ -2179,11 +2209,10 @@ msgstr "就这样吧，空中怪物。"
 msgid "Ssssss!"
 msgstr "嘶嘶！"
 
-# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/04_Journey.cfg:671
 msgid "All provisions are gathered; the flight is readied for departure, awaiting your command."
-msgstr ""
+msgstr "给养已悉数备齐；翼群已整装待发，静候你的号令。"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/04_Journey.cfg:675
@@ -2389,9 +2418,10 @@ msgstr "不可征募或召回"
 msgid "The humans and merfolk will attempt to recapture villages but wildlife will not"
 msgstr "人类和人鱼会尝试重新占领村庄，但野生动物不会"
 
-# Translated by openai with model deepseek-flash.
+# Translated by openai with model opencode-go:kimi-k3.1-pro.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/05_Threshold.cfg:463
+#, fuzzy
 msgid ""
 "It is here I shall plant my eyrie.\n"
 "\n"
@@ -2399,15 +2429,24 @@ msgid ""
 "From our long shameful exile adrift on sinking isles.\n"
 "Reascended to claim our forgotten birthright of this greater world."
 msgstr ""
+"就在此处，我当立下我的「巢堡」。\n"
+"\n"
+"我族将由此跨过门槛。\n"
+"走出漫长而耻辱的流放，不再漂泊于日渐沉没的群岛。\n"
+"复升而起，夺回这更广阔的世界，重拾我们早已遗忘的、与生俱来的权利。"
 
-# Translated by openai with model deepseek-flash.
+# Translated by openai with model opencode-go:kimi-k3.1-pro.
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/05_Threshold.cfg:471
+#, fuzzy
 msgid ""
 "The game looks sparser than these isles should bear...\n"
 "\n"
 "Some orcs may have drifted to here as well."
 msgstr ""
+"这里的易得猎物，看来比这些岛屿所能供养的更为稀少……\n"
+"\n"
+"或许有些兽人也漂流到了此处。"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/05_Threshold.cfg:477
@@ -2698,11 +2737,10 @@ msgstr ""
 msgid "It is just as I had feared."
 msgstr "果然如我所惧。"
 
-# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/05_Threshold.cfg:802
 msgid "Elaborate."
-msgstr ""
+msgstr "详述。"
 
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/05_Threshold.cfg:806
@@ -5328,7 +5366,6 @@ msgstr ""
 "看吧，你们招致了何种结局。\n"
 "你们无法将我们从这些山峰上逐走，正如我们无法将你们从深处拖出。"
 
-# Translated by openai with model opencode-go:minimax-m4.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:624
 msgid ""
@@ -5339,6 +5376,12 @@ msgid ""
 "The vast under world beneath these we shall not violate.\n"
 "Both of us may hunt the lowlands so long as one takes not the other as game."
 msgstr ""
+"我向你提出此约。\n"
+"\n"
+"群峰皆为我等领地。\n"
+"为兴建铸造场，峰中土壤亦归我等。\n"
+"其下的广袤地下世界，我等自当不予侵犯。\n"
+"双方皆可在低地狩猎，唯不得将彼此视为易得猎物。"
 
 #. [message]: speaker=Thurdakor
 #. "Not sure I like the sound of this deal."
@@ -5513,18 +5556,23 @@ msgstr ""
 "卡戎，纵然整个莫罗戈倾力而来，也降服不了这片土地。\n"
 "不能以我们曾力图采用的方式。"
 
-# Translated by openai with model opencode-go:minimax-m4.
+# Translated by openai with model opencode-go:kimi-k3.1-pro.
 #. [message]: speaker=Karron
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:250
+#, fuzzy
 msgid ""
 "Gor— ... ... never before have you spoken as this...\n"
 "\n"
 "Gorlack, by your own measure, you speak cowardice!"
 msgstr ""
+"戈——……你从未如此言语……\n"
+"\n"
+"戈拉克，以你自己的准则衡量，你所言便是怯懦！"
 
-# Translated by openai with model opencode-go:minimax-m4.
+# Translated by openai with model opencode-go:kimi-k3.1-pro.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:258
+#, fuzzy
 msgid ""
 "My measure was wrong.\n"
 "I thought we need only escape Morogor to fulfill our reascension from exile.\n"
@@ -5540,6 +5588,19 @@ msgid ""
 "That is why our noble Ancestors exiled us.\n"
 "Until we learn to temper our pride with fear we remain the creatures they exiled."
 msgstr ""
+"我的准则错了。\n"
+"我曾以为，只需逃离莫罗戈，我等便能从流放中复升。\n"
+"然而，我们也将莫罗戈的一部分带在了身上。\n"
+"它的无所畏惧。\n"
+"\n"
+"如同遭流放的祖先，我们满怀骄矜，沿最短的路径飞翔。\n"
+"我们斩杀面前的一切生灵，甚至彼此相残。\n"
+"我们变得与远古仇敌无异——兽众、巨灵、精界生物……还有龙人。\n"
+"直至我们如昔日的翼主莫罗戈一般，猝不及防地迎来败北。\n"
+"因为我们摒弃一切恐惧。\n"
+"\n"
+"这便是我们高贵的先祖流放我们的缘由。\n"
+"在学会以恐惧节制骄傲之前，我们仍是他们当年流放的那些生物。"
 
 #. [message]: speaker=Karron
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:274
@@ -5911,11 +5972,10 @@ msgstr ""
 msgid "You win, I go... I run."
 msgstr "你赢了，我走……我跑。"
 
-# Translated by openai with model opencode-go:minimax-m4.
 #. [message]: speaker=Karron
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:803
 msgid "You have one last victory over me... finish it."
-msgstr ""
+msgstr "你已最后一次胜过我……给我一个了结。"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:809
@@ -5959,11 +6019,12 @@ msgstr ""
 "\n"
 "这将是一场猎杀之战。"
 
-# Translated by openai with model opencode-go:minimax-m4.
+# Translated by openai with model opencode-go:kimi-k3.1-pro.
 #. [message]: speaker=Karron
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:838
+#, fuzzy
 msgid "Prey can no more make war on us than could the clouds."
-msgstr ""
+msgstr "猎物断不能向我等开战，流云亦不能。"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:844
