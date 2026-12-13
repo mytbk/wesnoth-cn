@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: wesnoth-1.20\n"
 "Report-Msgid-Bugs-To: https://bugs.wesnoth.org/\n"
 "POT-Creation-Date: 2026-08-03 03:45 UTC\n"
-"PO-Revision-Date: 2026-12-10 22:20+0800\n"
+"PO-Revision-Date: 2026-12-15 10:54+0800\n"
 "Last-Translator: vimacs <vimacs.hacks@gmail.com>\n"
 "Language-Team: Wesnoth Simplified Chinese Team\n"
 "Language: zh_CN\n"
@@ -549,10 +549,8 @@ msgstr "晋升为竞位者后，戈拉克只需再完成一项职责，便可确
 msgid "The opportunity arose with a summons from Dominant Vladnir..."
 msgstr "机会随着翼主维拉德尼尔的召令而来……"
 
-# Translated by openai with model opencode-go:glm-5.3-flash.
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:27
-#, fuzzy
 msgid ""
 "The treachery of Gorath Ohm was only a brush with the coming war between flights.\n"
 "Many eyes watch us that will soon be of rogues.\n"
@@ -561,12 +559,12 @@ msgid ""
 "For even now an infestation of voracious landbound creatures keeps a holdfast on our northernmost isle.\n"
 "This isle that was before bountiful with game is now laid bare by these infesters."
 msgstr ""
-"戈拉斯·奥姆的背叛，只是翼群之间将临之战的先声。\n"
-"许多眼睛正注视着我们，它们不久便将属于叛离者。\n"
-"它们窥伺着我们显露的弱处……\n"
+"戈拉斯·奥姆的背叛，不过是翼群间将至之战的一次前兆。\n"
+"许多注视我等的眼睛，不久将归于叛离者。\n"
+"它们窥伺我等的虚弱……\n"
 "\n"
-"就在此时，一群贪得无厌的陆行生物，正盘踞在我们最北端的岛屿上。\n"
-"这座岛屿原本满是易得猎物，如今已被这些侵扰者啃食殆尽。"
+"因为即便此刻，一群贪食的陆生生物仍盘踞于我等最北的岛屿。\n"
+"此岛先前猎物丰饶，如今已被这些侵扰者洗劫一空。"
 
 #. [part]
 #. [unit]: id=Vladnir, type=Drake Warden, role=dominant
@@ -587,7 +585,7 @@ msgstr "卡戎"
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:37
 msgid "So then let this pestilence be harvested in place of the meat it has taken!"
-msgstr "那就收割这疫害，抵偿它夺走的肉！"
+msgstr "既如此，便收割这群害虫，以抵偿它们所夺走的肉食！"
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:42
@@ -1283,20 +1281,18 @@ msgstr ""
 "很可能正是如此，瑞莎。\n"
 "现在说我们猎物在东方的去向。"
 
-# Translated by openai with model opencode-go:glm-5.3-flash.
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/02x_Victory_Feast.cfg:72
-#, fuzzy
 msgid ""
 "Perilous that way is.\n"
 "A wide stretch of sea unexceptional flyers might cross with fortune from the Winds.\n"
 "\n"
 "Then only a cluster of shoals to rest them, which might be slid past unnoticed with perilous ease."
 msgstr ""
-"那条路途凶险。\n"
-"需横渡一片宽阔的海域，寻常飞行者须凭命运之风的眷顾方能越过。\n"
+"那条路，凶险。\n"
+"一片宽海，寻常飞行者若得风之眷顾，或可越过。\n"
 "\n"
-"此后唯有一片礁群可供栖歇，若运气眷顾，悄然滑过亦非难事，然凶险暗藏。"
+"随后只有一小簇浅滩可供他们歇脚，他们或会浑然不觉地滑翔而过；凶险，恰在这轻易错过之中。"
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/02x_Victory_Feast.cfg:80
@@ -2413,7 +2409,6 @@ msgstr "不可征募或召回"
 msgid "The humans and merfolk will attempt to recapture villages but wildlife will not"
 msgstr "人类和人鱼会尝试重新占领村庄，但野生动物不会"
 
-# Translated by openai with model opencode-go:kimi-k3.1-pro.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/05_Threshold.cfg:463
 msgid ""
@@ -2423,6 +2418,11 @@ msgid ""
 "From our long shameful exile adrift on sinking isles.\n"
 "Reascended to claim our forgotten birthright of this greater world."
 msgstr ""
+"此地，我当设立我的巢堡。\n"
+"\n"
+"这将是我族穿行而过的门槛。\n"
+"自我们漫长而耻辱的流放中，漂泊于沉没的群岛之上。\n"
+"复升而起，夺回我们在这更广阔世界中被遗忘的天赋之权。"
 
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/05_Threshold.cfg:471
@@ -2431,6 +2431,9 @@ msgid ""
 "\n"
 "Some orcs may have drifted to here as well."
 msgstr ""
+"此地的易得猎物，看来比这些岛屿本应能供养的更为稀少……\n"
+"\n"
+"或许也有兽人漂流至此。"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/05_Threshold.cfg:477
@@ -3078,10 +3081,8 @@ msgstr ""
 "我恳求你，记起你为那些荣耀之梦而燃的<b>火焰</b>！\n"
 "你种姓的恩赐，曾在你的心中烧得最亮！"
 
-# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Karron
 #: data/campaigns/Winds_of_Fate/scenarios/05x_Early_Arrival.cfg:318
-#, fuzzy
 msgid ""
 "Gorlack... look across this narrow sea before us.\n"
 "\n"
@@ -3090,8 +3091,8 @@ msgid ""
 msgstr ""
 "戈拉克……望向我们面前这片窄海的对岸。\n"
 "\n"
-"看那支与你相对的‘人类’军团。\n"
-"看那些把守着通往最辽阔陆地之门槛的生物……"
+"看那支与你相对的“人类”军团。\n"
+"那些把守着通往最辽阔陆地之门槛的生物……"
 
 #. [message]: speaker=Karron
 #: data/campaigns/Winds_of_Fate/scenarios/05x_Early_Arrival.cfg:325
@@ -3303,6 +3304,7 @@ msgstr "是"
 msgid "I see we shall eat well this day!"
 msgstr "我看，今日我们自当饱餐！"
 
+# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/06_Landfall.cfg:404
 msgid "Alas! Karron is slain!"
@@ -3354,9 +3356,8 @@ msgstr ""
 # Translated by openai with model deepseek-flash.
 #. [message]: speaker=Karron
 #: data/campaigns/Winds_of_Fate/scenarios/06_Landfall.cfg:445
-#, fuzzy
 msgid "... You witnessed only moments ago how we slew a nest of them utterly."
-msgstr "……片刻之前，你才亲眼见到我们如何将一巢生物尽数屠灭。"
+msgstr ""
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/06_Landfall.cfg:449
@@ -3625,7 +3626,6 @@ msgstr ""
 "\n"
 "若我们不加以留意，我担心——"
 
-# Translated by openai with model opencode-go:glm-5.3-flash.
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/06x_Winds_of_Fate.cfg:169
 msgid ""
@@ -3635,6 +3635,11 @@ msgid ""
 "So many foes vanquished.\n"
 "Yet still you feel not how we shift the Winds by the force of our Will."
 msgstr ""
+"不要再提你的恐惧！\n"
+"\n"
+"如此多的挑战我们已克服。\n"
+"如此多的敌手已被击倒。\n"
+"然而你仍感受不到，我们如何以意志之力改变风势。"
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/06x_Winds_of_Fate.cfg:178
@@ -3647,7 +3652,6 @@ msgstr ""
 "\n"
 "「口传记忆」告诉我们，稳健的双翼可以乘上命运之风——"
 
-# Translated by openai with model opencode-go:glm-5.3-flash.
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/06x_Winds_of_Fate.cfg:185
 msgid ""
@@ -3663,6 +3667,17 @@ msgid ""
 "With no room left for <i>fear</i>.\n"
 "With all your Willful heart, make that world be!"
 msgstr ""
+"不！\n"
+"\n"
+"我们并非任由风势摆布。\n"
+"我们<b>塑造</b>风势。\n"
+"\n"
+"我们不摸索风途。\n"
+"我们开辟风途。\n"
+"\n"
+"用你心中全部火焰，感受世界应有的模样。\n"
+"让<b>恐惧</b>无处容身。\n"
+"以你全部意志之心，让那个世界成真！"
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/06x_Winds_of_Fate.cfg:200
@@ -3709,11 +3724,10 @@ msgstr "收成"
 msgid "Dominant Gorlack considered every hunting opportunity along the way to Wesmere."
 msgstr "翼主戈拉克考虑了前往韦弥尔途中的一切狩猎机会。"
 
-# Translated by openai with model opencode-go:glm-5.3-flash.
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/07_Harvest.cfg:22
 msgid "A deep green swamp offered adequate game. Yet the saurian Arinexis urged him on to the much fatter prize that lay just ahead..."
-msgstr ""
+msgstr "一片苍翠幽深的沼泽提供足够的易得猎物。然而蜥蜴人阿瑞尼克西斯却催促他继续前行，前方正有丰厚得多的猎物……"
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/07_Harvest.cfg:26
@@ -4234,7 +4248,7 @@ msgstr "戈拉克、瑞莎、阿瑞尼克西斯和泽德里克斯到达洞穴出
 #. [note]
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:235
 msgid "Recruits and recalled veterans which exit before Gorlack does will survive, the rest will die"
-msgstr "先于戈拉克撤离的新兵与召回的老兵将会存活，其余的将会死亡。"
+msgstr "先于戈拉克撤离的新兵与召回的老兵将会存活，其余的将会死亡"
 
 #. [note]
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:238
@@ -5041,10 +5055,8 @@ msgstr ""
 "\n"
 "它只一挥，我便倒地流血。"
 
-# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:362
-#, fuzzy
 msgid ""
 "My body froze me as it readied to flee...\n"
 "\n"
@@ -5058,10 +5070,8 @@ msgstr ""
 "\n"
 "逃走……弃瑞莎于死地……"
 
-# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:370
-#, fuzzy
 msgid ""
 "The agonizing guilt of that last thought—\n"
 "\n"
@@ -5072,16 +5082,15 @@ msgid ""
 "I felt the whole world around me burning for the means to save her."
 msgstr ""
 "最后那念头的愧疚，令我痛苦不堪——\n"
-"<b>让我的朋友去死。</b>\n"
+"\n"
+"<b>让我的朋友死去。</b>\n"
 "\n"
 "它以一股陌生的激情，重新点燃我的心。\n"
 "为救朋友，我愿做任何事。\n"
 "我感到周遭整个世界都在为救她的手段而燃烧。"
 
-# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:380
-#, fuzzy
 msgid ""
 "That is when I felt it beneath my right wing.\n"
 "A clasher’s spear, broken a reach beneath the head.\n"
@@ -5095,10 +5104,8 @@ msgstr ""
 "\n"
 "此刻，它在那里。"
 
-# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:388
-#, fuzzy
 msgid ""
 "The rogue turned to finish Resha.\n"
 "\n"
@@ -5110,10 +5117,8 @@ msgstr ""
 "我怀着全部憎恨扑向它。\n"
 "我将长矛深深刺入它冰冷的心。"
 
-# Translated by openai with model deepseek-flash.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:395
-#, fuzzy
 msgid ""
 "Ever since have I trusted absolutely in the fire that saved my friend...\n"
 "\n"
