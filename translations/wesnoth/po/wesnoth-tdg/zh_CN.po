@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.wesnoth.org/\n"
 "POT-Creation-Date: 2026-09-21 00:25 UTC\n"
-"PO-Revision-Date: 2026-11-03 19:27+0800\n"
+"PO-Revision-Date: 2026-12-17 21:45+0800\n"
 "Last-Translator: vimacs <vimacs.hacks@gmail.com>\n"
 "Language-Team: none\n"
 "Language: zh_CN\n"
@@ -4788,7 +4788,7 @@ msgstr "奥玛兰斯"
 #: data/campaigns/The_Deceivers_Gambit/scenarios/09_Omaranth.cfg:45
 #: data/campaigns/The_Deceivers_Gambit/scenarios/10_Houses_of_the_Dead.cfg:36
 msgid "Omaranth’s Flight"
-msgstr "奥玛兰斯之翼"
+msgstr "奥玛兰斯的翼群"
 
 #. [side]
 #: data/campaigns/The_Deceivers_Gambit/scenarios/09_Omaranth.cfg:63
@@ -5002,7 +5002,7 @@ msgid ""
 "A HUMAN COMES."
 msgstr ""
 "有物萌动。\n"
-"有人至焉。"
+"有人迫近。"
 
 #. [message]: speaker=Omaranth
 #: data/campaigns/The_Deceivers_Gambit/scenarios/09_Omaranth.cfg:528
@@ -5011,9 +5011,9 @@ msgid ""
 "IT IS WEAK.\n"
 "IT WILL DIE."
 msgstr ""
-"其形衰微。\n"
-"其力孱弱。\n"
-"其将亡矣。"
+"它体魄孱弱。\n"
+"它不堪一击。\n"
+"它将会殒命。"
 
 #. [message]: speaker=Delfador
 #: data/campaigns/The_Deceivers_Gambit/scenarios/09_Omaranth.cfg:535
@@ -5378,9 +5378,9 @@ msgid ""
 "Your spears were sharp.\n"
 "Your hearts were cold."
 msgstr ""
-"尔等旌旗赤矣。\n"
-"尔等矛戟利矣。\n"
-"尔等心肠冷矣。"
+"你们的旗帜是红的。\n"
+"你们的长矛是利的。\n"
+"你们的心是冷的。"
 
 #. [message]: speaker=VellinKa
 #: data/campaigns/The_Deceivers_Gambit/scenarios/10_Houses_of_the_Dead.cfg:485
@@ -5389,9 +5389,9 @@ msgid ""
 "Iliah-Malal burned our Eyrie.\n"
 "Iliah-Malal will die."
 msgstr ""
-"伊利阿-玛拉尔尝统尔等之军。\n"
-"伊利阿-玛拉尔焚我巢穴。\n"
-"伊利阿-玛拉尔终将殒命。"
+"伊利阿-玛拉尔统领你们的军队。\n"
+"伊利阿-玛拉尔焚毁我们的「巢堡」。\n"
+"伊利阿-玛拉尔将会死亡。"
 
 #. [message]: speaker=Delfador
 #: data/campaigns/The_Deceivers_Gambit/scenarios/10_Houses_of_the_Dead.cfg:491
@@ -5410,9 +5410,9 @@ msgid ""
 "Omaranth was strongest in our Eyrie.\n"
 "Omaranth’s fate was not seen by I."
 msgstr ""
-"奥玛兰斯，曾为吾翼群之翼主。\n"
-"奥玛兰斯，曾为吾巢穴中最强之者。\n"
-"奥玛兰斯之命运，吾未得窥见。"
+"奥玛兰斯是我们翼群的翼主。\n"
+"奥玛兰斯是「巢堡」中最强者。\n"
+"奥玛兰斯的命运，我未曾得见。"
 
 #. [message]: id=$sun_id
 #: data/campaigns/The_Deceivers_Gambit/scenarios/10_Houses_of_the_Dead.cfg:528
@@ -5537,14 +5537,14 @@ msgid ""
 "YOU SLAY MY SERVANTS.\n"
 "YOU UNDERSTAND NOTHING."
 msgstr ""
-"汝侵吾宅。\n"
-"汝戮吾仆。\n"
-"汝一无所知。"
+"你侵入我的家园。\n"
+"你屠戮我的仆从。\n"
+"你一无所知。"
 
 #. [message]: speaker=Omaranth
 #: data/campaigns/The_Deceivers_Gambit/scenarios/10_Houses_of_the_Dead.cfg:776
 msgid "NOW, YOU DIE."
-msgstr "今，汝当死。"
+msgstr "现在，你将死。"
 
 #. [objective]: condition=win
 #: data/campaigns/The_Deceivers_Gambit/scenarios/10_Houses_of_the_Dead.cfg:792
@@ -5713,7 +5713,7 @@ msgstr "岩与尘，骨与石……"
 #. [scenario]: id=10_Houses_of_the_Dead
 #: data/campaigns/The_Deceivers_Gambit/scenarios/10_Houses_of_the_Dead.cfg:1298
 msgid "Avenge my flight..."
-msgstr "为我的翼队复仇……"
+msgstr "为我的翼群复仇……"
 
 #. [scenario]: id=10_Houses_of_the_Dead
 #: data/campaigns/The_Deceivers_Gambit/scenarios/10_Houses_of_the_Dead.cfg:1299
