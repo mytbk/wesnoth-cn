@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: wesnoth-1.20\n"
 "Report-Msgid-Bugs-To: https://bugs.wesnoth.org/\n"
 "POT-Creation-Date: 2026-08-03 03:45 UTC\n"
-"PO-Revision-Date: 2026-12-16 23:12+0800\n"
+"PO-Revision-Date: 2026-12-18 11:29+0800\n"
 "Last-Translator: vimacs <vimacs.hacks@gmail.com>\n"
 "Language-Team: Wesnoth Simplified Chinese Team\n"
 "Language: zh_CN\n"
@@ -2990,7 +2990,6 @@ msgstr ""
 msgid "Ssso let that be your epitaph."
 msgstr "嘶嘶就让那成为你的墓志铭。"
 
-# Translated by openrouter with model z-ai/glm-4.5-air:free.
 #. [message]: speaker=narrator
 #. This text is partially cyphered by a Silver Mage or is written in an older dialect used for formal writing within the Silver Order.
 #. Basically, it serves as a small puzzle for players to decypher.

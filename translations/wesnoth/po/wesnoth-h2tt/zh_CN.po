@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: wesnoth-1.19\n"
 "Report-Msgid-Bugs-To: https://bugs.wesnoth.org/\n"
 "POT-Creation-Date: 2026-10-21 02:43 UTC\n"
-"PO-Revision-Date: 2026-12-17 12:56+0800\n"
+"PO-Revision-Date: 2026-12-18 11:26+0800\n"
 "Last-Translator: vimacs <vimacs.hacks@gmail.com>\n"
 "Language-Team: Wesnoth Simplified Chinese Team\n"
 "Language: zh_CN\n"
@@ -3416,7 +3416,6 @@ msgstr ""
 "纳尔迦的西门！我听说过这个地方……矮人的王国被兽人及其盟友粉碎时，那是一场可怕"
 "的惨剧。如今这里只剩下巨魔和废墟。"
 
-# Translated by openai with model deepseek-flash.
 #: data/campaigns/Heir_To_The_Throne/overworld/00c_northlands.cfg:1170
 msgid "Greater Knalga"
 msgstr "大纳尔迦"
@@ -11898,7 +11897,6 @@ msgid ""
 "He’s taken the bait. Quick, get down into the mines and alert the others."
 msgstr "他上钩了。快，下到矿井里去，通知其他人。"
 
-# Translated by openai with model deepseek-flash.
 #. [message]: speaker=knight
 #: data/campaigns/Heir_To_The_Throne/scenarios/17_Crossroads.cfg:181
 msgid ""
@@ -13894,7 +13892,6 @@ msgstr ""
 msgid "New Ability"
 msgstr "新技能"
 
-# Translated by openrouter with model deepseek/deepseek-v4-flash.
 #. [object]
 #: data/campaigns/Heir_To_The_Throne/scenarios/23_Northern_Winter.cfg:608
 msgid "Jeniver has gained the powerful <i>transmutation</i> ability!"
@@ -22838,7 +22835,6 @@ msgstr "珍妮芙的“<b>吹箭筒</b>”攻击现在每回合可使用两次�
 msgid "Improved Flashpowder"
 msgstr "强化闪光粉"
 
-# Translated by openai with model deepseek-flash.
 #. [object]
 #: data/campaigns/Heir_To_The_Throne/utils/smalltalk.cfg:843
 msgid "Jeniver’s “<i>flashpowder</i>” attack can now be used twice each turn!"
